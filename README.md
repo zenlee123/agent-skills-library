@@ -1,10 +1,10 @@
 # Agent Skills Library
 
-The largest open-source collection of agent skills -- 2,622 skills from 48 sources, organized into 34 categories.
+The largest open-source collection of agent skills -- 2,623 skills from 49 sources, organized into 34 categories.
 
-![Total Skills](https://img.shields.io/badge/skills-2%2C622-blue?style=flat-square)
+![Total Skills](https://img.shields.io/badge/skills-2%2C623-blue?style=flat-square)
  ![Categories](https://img.shields.io/badge/categories-34-green?style=flat-square)
- ![Sources](https://img.shields.io/badge/sources-48-orange?style=flat-square)
+ ![Sources](https://img.shields.io/badge/sources-49-orange?style=flat-square)
 
 ## Table of Contents
 
@@ -50,7 +50,7 @@ The largest open-source collection of agent skills -- 2,622 skills from 48 sourc
 | [3d-graphics](skills/3d-graphics/README.md) | 4 | 3D graphics, rendering, and visualization skills |
 | [aerospace](skills/aerospace/README.md) | 2 | Aerospace engineering, flight systems, and space technology |
 | [agents](skills/agents/README.md) | 9 | Agent frameworks, multi-agent systems, and agent orchestration |
-| [ai-ml](skills/ai-ml/README.md) | 314 | Artificial intelligence, machine learning, and deep learning |
+| [ai-ml](skills/ai-ml/README.md) | 315 | Artificial intelligence, machine learning, and deep learning |
 | [animation](skills/animation/README.md) | 1 | Animation, motion design, and keyframe techniques |
 | [architecture](skills/architecture/README.md) | 28 | Software architecture, system design, and design patterns |
 | [automation](skills/automation/README.md) | 806 | Workflow automation, scripting, and process orchestration |
@@ -86,13 +86,13 @@ The largest open-source collection of agent skills -- 2,622 skills from 48 sourc
 
 | Metric | Value |
 |--------|-------|
-| Total skills | 2,622 |
+| Total skills | 2,623 |
 | Categories | 34 |
-| Sources | 48 |
+| Sources | 49 |
 
 ## Source Attribution
 
-This library aggregates skills from the following 48 open-source repositories:
+This library aggregates skills from the following 49 open-source repositories:
 
 | # | Repository |
 |---|------------|
@@ -144,6 +144,7 @@ This library aggregates skills from the following 48 open-source repositories:
 | 46 | [viliamvolosv/n8n-opencode-skill](https://github.com/viliamvolosv/n8n-opencode-skill) |
 | 47 | [Code-and-Sorts/awesome-copilot-agents](https://github.com/Code-and-Sorts/awesome-copilot-agents) |
 | 48 | [anchildress1/awesome-github-copilot](https://github.com/anchildress1/awesome-github-copilot) |
+| 49 | [zenlee123/routerbase-agent-skills](https://github.com/zenlee123/routerbase-agent-skills) |
 
 ## License
 

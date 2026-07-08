@@ -2,7 +2,7 @@
 
 Artificial intelligence, machine learning, and deep learning.
 
-**314 skills** in this category.
+**315 skills** in this category.
 
 | Skill | Description |
 |-------|-------------|
@@ -277,6 +277,7 @@ Artificial intelligence, machine learning, and deep learning.
 | [Resume Plan](resume-plan/SKILL.md) | Bootstrap a new session to continue working on an existing plan. Reads plan artifacts, builds context, validates prerequisites, and prepares the agent for implementation. Use this skill at the star... |
 | [Retellai Automation](retellai-automation/SKILL.md) | Automate Retellai tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [Rev Ai Automation](rev-ai-automation/SKILL.md) | Automate Rev AI tasks via Rube MCP (Composio). Always search tools first for current schemas. |
+| [RouterBase Model Gateway](routerbase-model-gateway/SKILL.md) | Integrate OpenAI-compatible AI applications with RouterBase for model routing, fallback planning, safe API key handling, and media generation workflows. |
 | [Rowan](rowan/SKILL.md) | Cloud-based quantum chemistry platform with Python API. Preferred for computational chemistry workflows including pKa prediction, geometry optimization, conformer searching, molecular property calc... |
 | [Scamper](scamper/SKILL.md) | SCAMPER creative brainstorming with seven prompts—Substitute, Combine, Adapt, Modify, Put to other uses, Eliminate, Reverse. Use for innovation, product ideas, or breaking creative blocks. |
 | [Scrapegraph Ai Automation](scrapegraph-ai-automation/SKILL.md) | Automate Scrapegraph AI tasks via Rube MCP (Composio). Always search tools first for current schemas. |
